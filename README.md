@@ -403,10 +403,9 @@ This project is licensed under the **MIT License**.
 
 ---
 
-## 👥 Contributors
 
-- **Gopi** — Full-stack Development, AI Integration
-- **Pavi** — Project Management
+
+- **Pavi** —Full-stack Development, AI Integration Project Management
 
 ---
 
